@@ -1,0 +1,2 @@
+# course-random
+study notes
